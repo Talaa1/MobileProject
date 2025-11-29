@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <EditText
+            android:id="@+id/etFrom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="From"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/etTo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="To"
+            android:layout_marginBottom="12dp"/>
+
+
+        <Button
+            android:id="@+id/btnPickDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pick Date"
+            android:backgroundTint="@color/primaryBtn"
+            android:textColor="@color/white"/>
+
+        <TextView
+            android:id="@+id/tvDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Selected date: none"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Activity type:"
+            android:textStyle="bold"/>
+
+        <RadioGroup
+            android:id="@+id/rgType"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="12dp">
+
+            <RadioButton
+                android:id="@+id/rbNormal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Normal"/>
+
+            <RadioButton
+                android:id="@+id/rbDanger"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Dangerous"/>
+
+            <RadioButton
+                android:id="@+id/rbBeach"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Beach/Sea"/>
+        </RadioGroup>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Meals:" android:textStyle="bold"/>
+
+        <CheckBox android:id="@+id/cbBreakfast" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Breakfast"/>
+        <CheckBox android:id="@+id/cbLunch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Lunch"/>
+        <CheckBox android:id="@+id/cbDinner" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Dinner"/>
+
+        <Button
+            android:id="@+id/btnUpdate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Update Task"
+            android:backgroundTint="@color/primaryBtn"
+            android:textColor="@color/white"
+            android:layout_marginTop="16dp"/>
+
+        <Button
+            android:id="@+id/btnDelete"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Delete Task"
+            android:backgroundTint="#D9534F"
+            android:textColor="@color/white"
+            android:layout_marginTop="12dp"/>
+
+    </LinearLayout>
+</ScrollView>

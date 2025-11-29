@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primaryBtn">#6A8DFF</color>
+    <color name="secondaryBtn">#4CAF50</color>
+    <color name="textDark">#3A4A6B</color>
+
+    <color name="white">#FFFFFF</color>
+</resources>
